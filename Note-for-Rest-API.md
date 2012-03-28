@@ -1,4 +1,4 @@
-- GitHub 
+- GitHub  
     http://develop.github.com/
-- Twitter 
+- Twitter  
     https://dev.twitter.com/docs/api
