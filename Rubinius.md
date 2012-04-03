@@ -41,7 +41,15 @@
         inst->send(state, 0, state->symbol("main"));
         ````
 
-    ここまで読んでのTODO: ``State``クラス, ``VM``クラス, ``OnStack``クラス
+    - ここまで読んでのTODO:
+        - State クラス
+            [``hpp``](https://github.com/rubinius/rubinius/blob/master/vm/state.hpp)
+            [``cpp``](https://github.com/rubinius/rubinius/blob/master/vm/state.cpp)
+        - VM クラス
+            [``hpp``](https://github.com/rubinius/rubinius/blob/master/vm/vm.hpp)
+            [``cpp``](https://github.com/rubinius/rubinius/blob/master/vm/vm.cpp)
+        - OnStack クラス
+            [``hpp``](https://github.com/rubinius/rubinius/blob/master/vm/on_stack.hpp)
 
 ## Links ##
 - [Blogの記事](http://rubini.us/2011/10/18/contributing-to-rubinius/#code-tour)
