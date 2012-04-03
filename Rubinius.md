@@ -41,5 +41,7 @@
         inst->send(state, 0, state->symbol("main"));
         ````
 
+    ここまで読んでのTODO: ``State``クラス, ``VM``クラス, ``OnStack``クラス
+
 ## Links ##
 - [Blogの記事](http://rubini.us/2011/10/18/contributing-to-rubinius/#code-tour)
