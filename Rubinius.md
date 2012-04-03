@@ -48,7 +48,7 @@
         - VM クラス
             [``hpp``](https://github.com/rubinius/rubinius/blob/master/vm/vm.hpp)
             [``cpp``](https://github.com/rubinius/rubinius/blob/master/vm/vm.cpp)
-        - OnStack クラス
+        - OnStack クラス --- GCされないようにするためっぽい
             [``hpp``](https://github.com/rubinius/rubinius/blob/master/vm/on_stack.hpp)
 
 ## Links ##
