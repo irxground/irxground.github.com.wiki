@@ -1,3 +1,2 @@
-
-* [[Note for REST API]]
-
+- [[Note for REST API]]
+- [[Coding Rules]]
