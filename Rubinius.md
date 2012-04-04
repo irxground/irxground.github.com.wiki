@@ -1,5 +1,8 @@
 [Rubinius](http://rubini.us/)をコードリーディングするときのメモ
 
+- [document](http://rubini.us/doc/en)
+- [blog: contributing to rubinius](http://rubini.us/2011/10/18/contributing-to-rubinius/#code-tour)
+
 ## Memo ##
 
 1. Entry Point: [``vm/drivers/cli.cpp``](https://github.com/rubinius/rubinius/blob/master/vm/drivers/cli.cpp)
@@ -51,5 +54,3 @@
         - OnStack クラス --- GCされないようにするためっぽい
             [``hpp``](https://github.com/rubinius/rubinius/blob/master/vm/on_stack.hpp)
 
-## Links ##
-- [Blogの記事](http://rubini.us/2011/10/18/contributing-to-rubinius/#code-tour)
