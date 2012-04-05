@@ -1,6 +1,7 @@
 - [[Note for REST API]]
 - [[style guid]]
 - [[vocabulary]]
+- [[HTML5]]
 - Ruby
   - [[Rubinius]]
   - [[Rails]]
