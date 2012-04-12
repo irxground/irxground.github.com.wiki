@@ -14,3 +14,27 @@
 > [``ActiveRecord::Generators::MigrationGenerator``](https://github.com/rails/rails/blob/master/activerecord/lib/rails/generators/active_record/migration/migration_generator.rb)
 - [``Rails::Generators::NamedBase``](https://github.com/rails/rails/blob/master/railties/lib/rails/generators/named_base.rb)
 > [``Rails::Generators::MigrationGenerator``](https://github.com/rails/rails/blob/master/railties/lib/rails/generators/rails/migration/migration_generator.rb)
+
+## ActiveRecord - Association ##
+
+```Ruby
+def belongs_to(name, options = {})
+  Builder::BelongsTo.build(self, name, options)
+end
+```
+
+```Ruby
+class ActiveRecord::Associations::Builder::Association
+  def self.build(model, name, options)
+    new(model, name, options).build
+  end
+  def initialize(model, name, options)
+    @model, @name, @options = model, name, options
+  end
+  def build
+    validate_options
+    reflection = model.create_reflection(self.class.macro, name, options, model)
+    define_accessors
+    reflection
+  end
+```
