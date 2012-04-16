@@ -5,12 +5,17 @@
 Java
 
 ```Java
-public static int identityHashCode(Object x)
+class System {
+    public static int identityHashCode(Object x);
+}
 ```
 
 C#
 コレしか無いのか？
 
 ```CSharp
-Object.GetHashCode()
+using System.Runtime;
+class CompilerServices {
+    public static int GetHashCode(Object o);
+}
 ```
