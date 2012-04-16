@@ -10,8 +10,7 @@ class System {
 }
 ```
 
-C#
-コレしか無いのか？
+C#: ``Object.GetHashCode()`` のoverrideしてないものを呼ぶらしい
 
 ```CSharp
 using System.Runtime;
