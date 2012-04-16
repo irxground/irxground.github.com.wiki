@@ -13,8 +13,8 @@ class System {
 C#: ``Object.GetHashCode()`` のoverrideしてないものを呼ぶらしい
 
 ```CSharp
-using System.Runtime;
-class CompilerServices {
+using System.Runtime.CompilerServices;
+class RuntimeHelpers {
     public static int GetHashCode(Object o);
 }
 ```
