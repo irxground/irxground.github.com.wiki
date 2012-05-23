@@ -1,9 +1,7 @@
-
 ## フレームワーク
-- レイアウト系
-  - [blue print](http://blueprintcss.org/)
-- コンポーネント系
-  - [Twitter Bootstrap](http://twitter.github.com/bootstrap/)
+- [blue print](http://blueprintcss.org/)
+- [Twitter Bootstrap](http://twitter.github.com/bootstrap/)
+- [jQuery UI](http://addyosmani.github.com/jquery-ui-bootstrap/)
 
 ## ジェネレータ
 - [LESS](http://lesscss.org/)
