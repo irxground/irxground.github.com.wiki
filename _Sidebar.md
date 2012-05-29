@@ -6,4 +6,5 @@
 - Ruby
   - [[Rubinius]]
   - [[Rails]]
+  - [[ORMapper]]
 - [[Other Memo]]
