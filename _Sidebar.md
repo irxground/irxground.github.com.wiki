@@ -6,5 +6,5 @@
 - [[Ruby]]
   - [[Rubinius]]
   - [[Rails]]
-  - [[ORMapper]]
+- [[.NET Framework]]
 - [[Other Memo]]
