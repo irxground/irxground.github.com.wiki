@@ -8,6 +8,7 @@ Libraries for Ruby
 
 ## O/R mapper
 
-- ActiveRecord
+- ActiveRecord _- a part of [Ruby on Rails](http://rubyonrails.org/) -_
+  - [Arel](https://github.com/rails/arel)
 - [DataMapper](http://datamapper.org/)
 - [Sequel](http://sequel.rubyforge.org/)
