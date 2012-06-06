@@ -3,7 +3,7 @@
 - [[vocabulary]]
 - [[HTML5]]
   - [[CSS]]
-- Ruby
+- [[Ruby]]
   - [[Rubinius]]
   - [[Rails]]
   - [[ORMapper]]
