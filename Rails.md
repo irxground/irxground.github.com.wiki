@@ -1,5 +1,10 @@
 # Ruby on Rails #
 
+## Memo
+- テーブル名の複数形をなくす場合
+```
+ActiveRecord::Base.pluralize_table_names = false
+```
 
 ## Rails Generators ##
 
