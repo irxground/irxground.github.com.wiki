@@ -1,5 +1,6 @@
 # HTML 5
-HTML5がバズワード化しそうなので、自分の中でまとめる
+
+HTML5がバズワード化しそうなので、まとめる
 
 ## HTML parser
 
@@ -13,7 +14,7 @@ HTML5がバズワード化しそうなので、自分の中でまとめる
 
 ## HTML Semantics
 `<section>`要素や`<article>`要素など文書の意味をタグに持たせられるようになった。
-`<section>`により、`<h1>`と`<h2>`を使い分けなくてもよくなったのがかなり大きい。（特にブログなどで）
+`<section>`により、`<h1>`と`<h2>`を使い分けなくてもよくなったのが（特にブログなどで）かなり大きい。
 `<header>`, `<nav>`, `<aside>`などは間違った内容を紹介している記事が多いので注意。
 
 さらに、HTML5の外だが、[microformats](http://microformats.org/), [schema.org](http://schema.org/) などの利用により
