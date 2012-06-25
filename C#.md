@@ -8,7 +8,7 @@
 
 ```CSharp
 public class Foo {
-  // ----- ----- ----- ----- fields ----- ----- ----- -----
+  // ----- ----- ----- ----- field ----- ----- ----- -----
   // まず定数
   private const string TOKEN = "aaporiutaio";
   
@@ -28,7 +28,7 @@ public class Foo {
      set { FieldB = value.SubString(0, value.Length / 2; }
   }
 
-  // ----- ----- ----- ----- property ----- ----- ----- -----
+  // ----- ----- ----- ----- method ----- ----- ----- -----
 
   // 先に static メソッドの public -> private の順で
   // 次にインスタンスメソッドの public -> protected -> private 。
