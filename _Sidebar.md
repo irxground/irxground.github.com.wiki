@@ -5,6 +5,7 @@
 - [[HTML5]]
   - [[CSS]]
 - [[Ruby]]
+  - [[RubyLib]]
   - [[Rubinius]]
   - [[Rails]]
 - [[.NET Framework]]
