@@ -5,6 +5,7 @@ class Program {
 
 public void Main() { Spec.RunAllTest(); }
 
+[TestCase]
 public void MethodA() {
     Spec.Describe("Integer is addable.")
         .Assert(1 + 1, v => v == 2);
