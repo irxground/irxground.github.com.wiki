@@ -14,7 +14,8 @@ FooBar::Application.routes.draw do
     resources :users, only: [:show]
   end
 end
-# ===== ===== ===== ===== =====
+```
+```ruby
 class GroupsController
   def index; end
   def show;  id = params[:id]; end
@@ -28,8 +29,9 @@ class UsersController
     user_id  = params[:user_id]
   end
 end
-# ===== ===== ===== ===== =====
-link_to 'Taro', group_user_path(3, 5)
+```
+```html
+<%= link_to 'Taro', group_user_path(3, 5) %>
 ```
 
 C#でやりたいこと
@@ -55,7 +57,7 @@ public class GroupShard : Shard{
     public Response GetInfo(int id) { throw new NotImplementedException(); }
 
     [Route(":id/users")]
-    public UserShard GetUserShard(int id) { return new UserShard(id); }
+    public UserShard GetUser(int id) { return new UserShard(id); }
 }
 public class UserShard : Shard {
     private readonly int _GroupId;
@@ -63,4 +65,11 @@ public class UserShard : Shard {
     [Action(HttpMethod.Get, Path=":id")]
     public Response Show(int id) { throw new NotImplementedException(); }
 }
+```
+```html
+<%= Html.LinkTo("Taro", e => e.GetGroup.GetUser(3).Show(5) %>
+```
+微妙にインデックスの位置がおかしい気がするので、こちらのほうがより良い
+```html
+<%= Html.LinkTo("Taro", e => e.Groups[3].User[5].Show %>
 ```
