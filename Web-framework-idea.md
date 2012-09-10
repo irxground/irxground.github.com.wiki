@@ -71,5 +71,5 @@ public class UserShard : Shard {
 ```
 微妙にインデックスの位置がおかしい気がするので、こちらのほうがより良い
 ```erb
-<%= Html.LinkTo("Taro", e => e.Groups[3].User[5].Show %>
+<%= Html.LinkTo("Taro", e => e.Group[3].User[5].Show %>
 ```
