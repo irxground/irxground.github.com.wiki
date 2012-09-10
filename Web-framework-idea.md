@@ -1,4 +1,3 @@
-
 Railsの場合
 
 ```ruby
@@ -33,7 +32,7 @@ link_to 'Taro', group_user_path(3, 5)
 
 C#でやりたいこと
 ```csharp
-public class ApplicationEngine {
+public class FooBarEngine : ApplicationEngine {
     [Route("group")]
     public GroupShard GetGroup { return new GroupShard(); }
 }
