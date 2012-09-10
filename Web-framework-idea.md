@@ -47,7 +47,7 @@ public class GroupShard : Shard{
     [Action(HttpMethod.Get)]
     public Response Index() { throw new NotImplementedException(); }
     [Action(HttpMethod.Get, Path=":id")]
-    public Response Index(int id) { throw new NotImplementedException(); }
+    public Response Show(int id) { throw new NotImplementedException(); }
     [Action(HttpMethod.Post)]
     public Response Create() { throw new NotImplementedException(); }
 
