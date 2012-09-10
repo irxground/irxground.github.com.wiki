@@ -30,7 +30,7 @@ class UsersController
   end
 end
 ```
-```html
+```erb
 <%= link_to 'Taro', group_user_path(3, 5) %>
 ```
 
@@ -66,10 +66,10 @@ public class UserShard : Shard {
     public Response Show(int id) { throw new NotImplementedException(); }
 }
 ```
-```html
+```erb
 <%= Html.LinkTo("Taro", e => e.GetGroup.GetUser(3).Show(5) %>
 ```
 微妙にインデックスの位置がおかしい気がするので、こちらのほうがより良い
-```html
+```erb
 <%= Html.LinkTo("Taro", e => e.Groups[3].User[5].Show %>
 ```
