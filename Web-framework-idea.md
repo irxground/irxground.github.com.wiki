@@ -41,9 +41,9 @@ public class FooBarEngine : ApplicationEngine {
     public Response GetRoot() { return GetGroup().Index(); }
 
     [Route("group")]
-    public GroupShard GetGroup { return new GroupShard(); }
+    public GroupShard GetGroup() { return new GroupShard(); }
 }
-public class GroupShard : Shard{
+public class GroupShard : Shard {
     [Action(HttpMethod.Get)]
     public Response Index() { throw new NotImplementedException(); }
     [Action(HttpMethod.Get, Path=":id")]
