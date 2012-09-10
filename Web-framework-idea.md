@@ -1,0 +1,62 @@
+
+Railsの場合
+
+```ruby
+FooBar::Application.routes.draw do
+  resources :groups, only: [:index, :show, :create] do
+    collection do
+      get 'ranking'
+    end
+    member do
+      get 'info'
+    end
+    resources :users, only: [:show]
+  end
+end
+# ===== ===== ===== ===== =====
+class GroupsController
+  def index; end
+  def show;  id = params[:id]; end
+  def create;                  end
+  def ranking;                 end
+  def info;    id = params[:id]; end
+end
+class UsersController
+  def show
+    group_id = params[:group_id]
+    user_id  = params[:user_id]
+  end
+end
+# ===== ===== ===== ===== =====
+link_to 'Taro', group_user_path(3, 5)
+```
+
+C#でやりたいこと
+```csharp
+public class ApplicationEngine {
+    [Route("group")]
+    public GroupShard GetGroup { return new GroupShard(); }
+}
+public class GroupShard : Shard{
+    [Action(HttpMethod.Get)]
+    public Response Index() { throw new NotImplementedException(); }
+    [Action(HttpMethod.Get, Path=":id")]
+    public Response Index(int id) { throw new NotImplementedException(); }
+    [Action(HttpMethod.Post)]
+    public Response Create() { throw new NotImplementedException(); }
+
+    [Action(HttpMethod.Get, Path="ranking")]
+    public Response Ranking() { throw new NotImplementedException(); }
+    [Action(HttpMethod.Get, Path=":id/info")]
+    public Response GetInfo(int id) { throw new NotImplementedException(); }
+
+    [Route(":id/users")]
+    public UserShard GetUserShard(int id) { return new UserShard(id); }
+}
+public class UserShard : Shard {
+    private readonly int _GroupId;
+    public UserSard(int groupId) { _GroupId = groupId; }
+    [Action(HttpMethod.Get, Path=":id")]
+    public Response Show(int id) { throw new NotImplementedException(); }
+}
+```
