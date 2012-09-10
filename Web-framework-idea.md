@@ -2,6 +2,8 @@ Railsの場合
 
 ```ruby
 FooBar::Application.routes.draw do
+  root to: 'groups#index'
+
   resources :groups, only: [:index, :show, :create] do
     collection do
       get 'ranking'
@@ -33,6 +35,9 @@ link_to 'Taro', group_user_path(3, 5)
 C#でやりたいこと
 ```csharp
 public class FooBarEngine : ApplicationEngine {
+    [Action(HttpMethod.Get, Path="")]
+    public Response GetRoot() { return GetGroup().Index(); }
+
     [Route("group")]
     public GroupShard GetGroup { return new GroupShard(); }
 }
