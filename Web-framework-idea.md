@@ -17,10 +17,10 @@ end
 ```
 ```ruby
 class GroupsController
-  def index; end
-  def show;  id = params[:id]; end
-  def create;                  end
-  def ranking;                 end
+  def index;                     end
+  def show;    id = params[:id]; end
+  def create;                    end
+  def ranking;                   end
   def info;    id = params[:id]; end
 end
 class UsersController
