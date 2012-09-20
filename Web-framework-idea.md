@@ -40,7 +40,7 @@ public class FooBarEngine : ApplicationEngine {
     [Action(HttpMethod.Get, Path="")]
     public Response GetRoot() { return GetGroup().Index(); }
 
-    [Route("group")]
+    [Route("groups")]
     public GroupShard GetGroup() { return new GroupShard(); }
 }
 public class GroupShard : Shard {
@@ -67,9 +67,56 @@ public class UserShard : Shard {
 }
 ```
 ```erb
+<!--         <a href="/groups/3/user/5">Taro</a>          -->
 <%= Html.LinkTo("Taro", e => e.GetGroup.GetUser(3).Show(5) %>
 ```
 微妙にインデックスの位置がおかしい気がするので、こちらのほうがより良い
 ```erb
 <%= Html.LinkTo("Taro", e => e.Group[3].User[5].Show %>
+```
+その場合、以下のようにShardを書く必要がある
+```csharp
+public class FooBarEngine : ApplicationEngine {
+    [Action(HttpMethod.Get, Path="")]
+    public Response GetRoot() { return GetGroup().Index(); }
+
+    [Route("groups")]
+    public GroupShard Group { get { return new GroupShard(); } }
+}
+public class GroupShard : Shard {
+    [Action(HttpMethod.Get)]
+    public Response Index() { throw new NotImplementedException(); }
+    [Action(HttpMethod.Post)]
+    public Response Create() { throw new NotImplementedException(); }
+    [Action(HttpMethod.Get, Path="ranking")]
+    public Response Ranking() { throw new NotImplementedException(); }
+
+    [Route(":id")]
+    public Member this[int id] { get { return new Member(id); } }
+
+    public class Member : Shard {
+        private readonly int _Id;
+        public Member(int id) { _Id = id; }
+
+        [Action(HttpMethod.Get)]
+        public Response Show() { throw new NotImplementedException(); }
+        [Action(HttpMethod.Get, Path="info")]
+        public Response GetInfo() { throw new NotImplementedException(); }
+
+        [Route("users")]
+        public UserShard User { get { return new UserShard(id); } }
+    }
+}
+public class UserShard : Shard {
+    private readonly int _GroupId;
+    public UserSard(int groupId) { _GroupId = groupId; }
+
+    [Route(":id")]
+    public Member this[int id] { get { return new Member(_GroupId, id); } }
+
+    public class Member : Shard {
+        [Action(HttpMethod.Get)]
+        public Response Show() { throw new NotImplementedException(); }
+    }
+}
 ```
