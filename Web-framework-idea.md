@@ -67,7 +67,7 @@ public class UserShard : Shard {
 }
 ```
 ```erb
-<!--         <a href="/groups/3/user/5">Taro</a>          -->
+<!--         <a href="/groups/3/users/5">Taro</a>         -->
 <%= Html.LinkTo("Taro", e => e.GetGroup.GetUser(3).Show(5) %>
 ```
 微妙にインデックスの位置がおかしい気がするので、こちらのほうがより良い
@@ -115,6 +115,11 @@ public class UserShard : Shard {
     public Member this[int id] { get { return new Member(_GroupId, id); } }
 
     public class Member : Shard {
+        private readonly int _Id;
+        private readonly int _GroupId;
+
+        public Member(int id, int groupId) { _Id = id; _GroupId = groupId; }
+
         [Action(HttpMethod.Get)]
         public Response Show() { throw new NotImplementedException(); }
     }
