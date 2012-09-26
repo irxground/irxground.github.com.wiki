@@ -6,6 +6,22 @@
 ActiveRecord::Base.pluralize_table_names = false
 ```
 
+## Handled Exceptions
+<table>
+<tr><th>	Status Code	<th>	Exception	<th>	Reason
+<tr><td>	404 NotFound	<tr>	ActionController::RoutingError	<tr>	routes.rbが解決できなかった
+<tr><td>	404 NotFound	<tr>	AbstractController::ActionNotFound	<tr>	routes.rbで指定されたActionが見つからなかった
+<tr><td>	405 Method Not Allowed	<tr>	ActionController::MethodNotFound	<tr>	不明
+<tr><td>	501 Not Implemented	<tr>	ActionController::NotImplemented	<tr>	不明、直接この例外を投げるべきか？
+<tr><td>	406 Not Acceptable	<tr>	ActionController::UnknownFormat	<tr>	HTMLを返すActionにJSONを要求したなど
+<tr><td>	422 Unprocessable Entity	<tr>	ActionController::InvalidAuthenticityToken	<tr>	
+<tr><td>	400 Bad Request	<tr>	ActionController::BadRequest	<tr>	不明
+<tr><td>	404 NotFound	<tr>	ActiveRecord::RecordNotFound	<tr>	find(id)で見つからなかった場合
+<tr><td>	409 Conflict	<tr>	ActiveRecord::StaleObjectError	<tr>	楽観ロックで競合した場合
+<tr><td>	422 Unprocessable Entity	<tr>	ActiveRecord::RecordInvalid	<tr>	設定したvalidationに失敗したとき。
+<tr><td>	422 Unprocessable Entity	<tr>	ActiveRecord::RecordNotSaved	<tr>	不明（validationで失敗したときらしいが）
+</table>
+
 ## Rails Generators ##
 
 [Creating and Customizing Rails Generators & Templates](http://guides.rubyonrails.org/generators.html)
