@@ -4,6 +4,7 @@
 - [[vocabulary]]
 - [[HTML5]]
   - [[CSS]]
+  - [[SEO]]
 - [[Ruby]]
   - [[ruby/lib]]
   - [[Rubinius]]
