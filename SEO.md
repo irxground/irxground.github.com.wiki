@@ -1,5 +1,5 @@
 ## to study
 
 - microformats
-- open graph
+- Open Graph Protocol
 - aria
