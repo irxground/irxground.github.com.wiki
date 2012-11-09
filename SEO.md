@@ -1,5 +1,6 @@
 ## to study
 
-- microformats
+- microformats, microdata, RDFa
+  - Googleが頑張ってる感じ
 - Open Graph Protocol
-- aria
+  - Facebook, mixi など
