@@ -21,3 +21,13 @@ git pull --rebase
 git log --oneline
 ```
 で一行表示
+
+## clean
+untracked なファイルを削除
+```
+git clean -fd
+```
+gitignoreされているファイルを削除
+```
+git clean -fX
+```
