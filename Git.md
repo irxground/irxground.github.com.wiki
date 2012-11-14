@@ -1,6 +1,4 @@
-## Networkをきれいにするために
-
-### pull --rebase
+## git pull
 ```
 git pull --rebase
 ```
@@ -10,3 +8,9 @@ git pull --rebase
     rebase = true
 ```
 とすることでオプションをつけなくても自動的にrebaseされる
+
+## log
+```
+git log --oneline
+```
+で一行表示
