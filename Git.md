@@ -1,4 +1,11 @@
-## git pull
+## push
+```
+[push]
+    default = upstream
+```
+でカレントブランチのみpush
+
+## pull
 ```
 git pull --rebase
 ```
