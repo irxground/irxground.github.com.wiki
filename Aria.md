@@ -8,3 +8,4 @@
 
 ### 解説
 - http://blog.e-riverstyle.com/2012/12/roleariawaiariahtml5-advent-ca.html
+- http://msdn.microsoft.com/ja-jp/magazine/jj863135.aspx
