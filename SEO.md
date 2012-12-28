@@ -1,3 +1,8 @@
+## Links
+
+### microdata
+- http://hyper-text.org/archives/2012/12/html5_microdata_getstarted.shtml
+
 ## to study
 
 - microformats, microdata, RDFa
