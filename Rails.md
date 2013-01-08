@@ -1,5 +1,8 @@
 # Ruby on Rails #
 
+## links
+[データ型一覧＆DB対応表](http://kosuke-komiya.info/wiki/index.php?RubyOnRails_Types)
+
 ## Memo
 - テーブル名の複数形をなくす場合
 ```
