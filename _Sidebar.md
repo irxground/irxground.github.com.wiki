@@ -14,6 +14,7 @@
 - [[.NET Framework]]
     - [[Web Framework Idea]]
     - [[Test Framework]]
+    - [[AsyncTask]
     - [[Win8 App]]
 - [[Other Memo]]
 - [[MTG]]
