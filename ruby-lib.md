@@ -4,7 +4,7 @@
 {a: 1, b: 2, c: 3}.fetch(:d) # error
 ```
 ```ruby
-{a: 1, b: 2, c: 3}.values_at(:a, :c, :d) #=> [1, 3, nil]
+{a: 1, b: 2, c: 3}.values_at(:a, :c, :x) #=> [1, 3, nil]
 ```
 ```ruby
 {a: 1, b: 2, c: 3}.except(:a, :c) #=> {b: 2}
