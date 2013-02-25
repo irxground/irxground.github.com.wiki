@@ -1,3 +1,13 @@
+## Enumerator
+```ruby
+def alphabet
+  return Enumerator.new(self, __method__) unless block_given?
+  yield 'a'
+  yield 'b'
+  # ...
+end
+```
+
 ## Hash
 ```ruby
 {a: 1, b: 2, c: 3}.fetch(:a) #=> 1
