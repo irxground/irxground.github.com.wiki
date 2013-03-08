@@ -9,6 +9,7 @@
       - [[SEO]]
       - [[Aria]]
 - [[Ruby]]
+    - [[Ruby/Tips]]
     - [[ruby/lib]]
     - [[Rubinius]]
     - [[Rails]]
