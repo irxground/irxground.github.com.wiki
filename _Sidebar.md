@@ -4,6 +4,7 @@
 - [[style guid]]
     - [[C#]]
 - [[vocabulary]]
+- [[JavaScript]]
 - [[HTML5]]
       - [[CSS]]
       - [[SEO]]
