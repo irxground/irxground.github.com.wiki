@@ -13,3 +13,7 @@
 
 ## ドキュメント
 - [StyleDocco](http://jacobrask.github.com/styledocco/)
+
+## 他
+- [A Guide to CSS Support in Email](http://www.campaignmonitor.com/css/)
+
