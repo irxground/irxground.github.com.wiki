@@ -16,3 +16,6 @@ Libraries for Ruby
 ## Template Engine
 - [Slim](http://slim-lang.com/)
 - [Haml](http://haml.info/)
+
+## Others
+- [better errors](https://github.com/charliesome/better_errors)
