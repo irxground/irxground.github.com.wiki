@@ -14,5 +14,5 @@ Libraries for Ruby
 - [Sequel](http://sequel.rubyforge.org/)
 
 ## Template Engine
-- (Slim)[http://slim-lang.com/]
-- (Haml)[http://haml.info/]
+- [Slim](http://slim-lang.com/)
+- [Haml](http://haml.info/)
