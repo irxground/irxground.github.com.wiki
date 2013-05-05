@@ -12,3 +12,7 @@ Libraries for Ruby
   - [Arel](https://github.com/rails/arel)
 - [DataMapper](http://datamapper.org/)
 - [Sequel](http://sequel.rubyforge.org/)
+
+## Template Engine
+- (Slim)[http://slim-lang.com/]
+- (Haml)[http://haml.info/]
