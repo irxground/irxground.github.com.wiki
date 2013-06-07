@@ -1,7 +1,8 @@
 # Ruby on Rails #
 
 ## links
-[データ型一覧＆DB対応表](http://kosuke-komiya.info/wiki/index.php?RubyOnRails_Types)
+- [データ型一覧＆DB対応表](http://kosuke-komiya.info/wiki/index.php?RubyOnRails_Types)
+- 永続化しないモデルの作り方 [Rails3 ActiveRecordではないモデル](http://tsubo3.wordpress.com/2011/12/26/rails3-activerecord%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%84%E3%83%A2%E3%83%87%E3%83%AB/)
 
 ## Memo
 - テーブル名の複数形をなくす場合
