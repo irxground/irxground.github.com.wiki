@@ -1,6 +1,4 @@
-# Memo
-
-# Almost unique id
+## Almost unique id
 
 Java
 
