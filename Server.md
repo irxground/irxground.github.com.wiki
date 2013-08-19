@@ -1,3 +1,8 @@
+### Infra
+
+- [LXC - Linux Containers](http://lxc.sourceforge.net/)
+- [Chef](http://www.opscode.com/chef/)
+- [Capistrano](http://www.capistranorb.com/)
 
 ### Logging
 
