@@ -1,3 +1,2 @@
-
-- RFC2119
+- RFC2119 [和訳](http://www.cam.hi-ho.ne.jp/mendoxi/rfc/rfc2119j.html)
     - `MUST`や`SHOULD`の使い方を定めたもの
