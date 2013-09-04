@@ -16,6 +16,7 @@
         - [[ruby/lib]]
         - [[Rubinius]]
         - [[Rails]]
+    - [[PHP]]
 - Tools
     - [[SublimeText]]
     - [[Server]]
