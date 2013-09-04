@@ -3,7 +3,6 @@
     - [[Other Memo]]
     - [[C#]]
         - [[.NET Framework]]
-    - [[Test Framework]]
         - [[async/await]]
         - [[Win8 App]]
     - [[JavaScript]]
@@ -31,6 +30,7 @@
 - Idea/RememberMe
     - [[vocabulary]]
     - [[Web Framework Idea]]
+    - [[Test Framework]]
 - [[MTG]]
 
 [[_sidebar]]
