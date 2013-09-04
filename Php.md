@@ -1,4 +1,3 @@
-
 ### Links
 
-- [PHP - the Right Way](http://ja.phptherightway.com/)
+- [PHP - The Right Way](http://ja.phptherightway.com/)
