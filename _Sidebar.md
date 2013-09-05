@@ -18,6 +18,7 @@
         - [[Rails]]
     - [[PHP]]
 - Tools
+    - [[Page Generator]]
     - [[SublimeText]]
     - [[Server]]
     - [[Git]]
