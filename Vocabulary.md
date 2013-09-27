@@ -1,7 +1,14 @@
-# 語彙
+|名称                          |説明                |
+|------------------------------|-------------------|
+|Eager(先行?), strict(正格)     |プログラムが読まれたタイミングで実行|
+|Lazy(遅延), non-strict(非正格) |必要になったら実行|
 
-<table>
-    <tr><th colspan=2>名称<th>説明
-    <tr><td>Eager(先行?)<td>strict(正格)<td>指定された時点で実行する
-    <tr><td>Lazy(遅延)<td>non-strict(非正格)<td>必要になった時点で実行する
-</table>
+|振る舞い|名称|
+|-------|----|
+|値 → 値|function (関数)|
+|値 → 型|dependent type (依存型)|
+|型 → 値|parametric polymorphism|
+|型 → 型|type constructor / type operator|
+
+
+
