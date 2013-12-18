@@ -44,3 +44,10 @@ if文のために `[`コマンドが用意されている。
 [ -d dir_path ]    # ディレクトリが存在する
 [ -f file_path ]   # ファイルが存在する
 ```
+
+## color
+`\e[31m`により色が赤くなり、`\e[0m`で元に戻る。
+
+```sh
+echo "This is \e[31mdanger\e[0m task"
+```
