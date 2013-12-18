@@ -1,4 +1,5 @@
 - Languages
+    - [[bash]]
     - [[style guid]]
     - [[Other Memo]]
     - [[C#]]
