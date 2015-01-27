@@ -6,6 +6,7 @@
         - [[.NET Framework]]
         - [[async/await]]
         - [[Win8 App]]
+        - [[DLR]]
     - [[JavaScript]]
     - [[HTML5]]
         - [[SEO]]
