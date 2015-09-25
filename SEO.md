@@ -9,3 +9,11 @@
   - Googleが頑張ってる感じ
 - Open Graph Protocol
   - Facebook, mixi など
+
+# SMO - Social Media Optimization
+
+## Twitter
+
+- [Twitter Card](https://dev.twitter.com/cards/overview)
+- [Twitter Card Validator](https://cards-dev.twitter.com/validator)
+
