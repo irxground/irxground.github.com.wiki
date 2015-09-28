@@ -12,6 +12,11 @@
 
 # SMO - Social Media Optimization
 
+## Facebook
+
+- [Open Graph protocol](http://ogp.me/)
+- [Facebook metadata checker](https://developers.facebook.com/tools/debug/)
+
 ## Twitter
 
 - [Twitter Card](https://dev.twitter.com/cards/overview)
