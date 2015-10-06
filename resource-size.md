@@ -26,7 +26,8 @@
 - Android
     - ストア 高解像度アイコン (512 x 512)
 - iOS
-    - [Web Clip](https://developer.apple.com/library/ios/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html) (60 x 60 デフォルト、端末ごとの設定もあり)
+    - [Web Clip](https://developer.apple.com/library/ios/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html) (自由。大きめが良い。サイズ指定するとより良い)
+        - スマホのブックマーク用アイコン。Androidも同様。絶対PATHのほうが良いらしい
 
 ## 背景など
 
