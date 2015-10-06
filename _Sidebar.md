@@ -12,6 +12,7 @@
         - [[SEO]]
         - [[Aria]]
         - [[Font]]
+        - [[resource size]]
     - [[CSS]]
     - [[Ruby]]
         - [[Ruby/Tips]]
