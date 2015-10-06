@@ -21,13 +21,17 @@
 - Facebook
     - アプリアイコン (1024 x 1024)
 
-### スマホ
+### モバイル
 
 - Android
     - ストア 高解像度アイコン (512 x 512)
-- iOS
+- Android / iOS
     - [Web Clip](https://developer.apple.com/library/ios/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html) (自由。大きめが良い。サイズ指定するとより良い)
         - スマホのブックマーク用アイコン。Androidも同様。絶対PATHのほうが良いらしい
+- Windows
+    - ライブタイル (browserconfig.xml) (128×128, 270×270, 270×558, 558×558)
+
+
 
 ## 背景など
 
