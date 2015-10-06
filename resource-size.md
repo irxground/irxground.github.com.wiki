@@ -1,23 +1,32 @@
 # Resource Size
 
-## 極小
+## 極小アイコン
 
-- favicon
-    - 16x16
+- favicon (16 x 16)
+- facebook app small icon (16 x 16)
 
 ## 画像アイコン
 
 ### Web
 
+- Twitter
+    - アカウント画像 (Free)
+- Facebook
+    - アプリアイコン (1024 x 1024)
+
 ### ネイティブ
 
-#### Android
-
-- ストア内アイコン
-    - 512x512
-
+- Android
+    - ストア 高解像度アイコン (512 x 512)
 
 
 ## 背景など
 
-
+- Android Store
+    - 宣伝用画像 (1024 x 500)
+    - プロモーション画像 (180 x 120 optional)
+- Facebook App
+    - Cover Image (800 x 150)
+    - Banner (1200 x 627)
+    - Hero Banner (1848 x 682 optional)
+    - Web Banner (155 x 100)
