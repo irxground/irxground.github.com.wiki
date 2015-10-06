@@ -25,7 +25,8 @@
 
 - Android
     - ストア 高解像度アイコン (512 x 512)
-
+- iOS
+    - [Web Clip](https://developer.apple.com/library/ios/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html) (60 x 60 デフォルト、端末ごとの設定もあり)
 
 ## 背景など
 
