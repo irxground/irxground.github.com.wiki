@@ -10,7 +10,11 @@
 ### Web
 
 - Twitter
-    - アカウント画像 (Free)
+    - アカウント画像 (自由)
+- Twitter Card
+    - Summary Card (120 x 120 以上)
+- Twitter App
+    - アイコン画像 (自由)
 - Facebook
     - アプリアイコン (1024 x 1024)
 
