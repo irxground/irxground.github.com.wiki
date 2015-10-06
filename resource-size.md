@@ -11,10 +11,13 @@
 
 - Twitter
     - アカウント画像 (自由)
-- Twitter Card
+- Twitter Card (ref: https://dev.twitter.com/cards/types/summary )
     - Summary Card (120 x 120 以上)
 - Twitter App
     - アイコン画像 (自由)
+- Open Graph
+    - Facebook (ref: https://developers.facebook.com/docs/sharing/best-practices )
+        - 1200 x 630 推奨、 600 x 315 以下は小サイズ、 200 x 200 以下は極小
 - Facebook
     - アプリアイコン (1024 x 1024)
 
