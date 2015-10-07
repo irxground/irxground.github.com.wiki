@@ -2,7 +2,9 @@
 
 ## 極小アイコン
 
-- favicon (16 x 16)
+ref: http://realfavicongenerator.net/
+
+- favicon (16 x 16, 32 x 32)
 - facebook app small icon (16 x 16)
 
 ## 画像アイコン
