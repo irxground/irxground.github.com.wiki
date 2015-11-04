@@ -22,3 +22,6 @@
 - [Twitter Card](https://dev.twitter.com/cards/overview)
 - [Twitter Card Validator](https://cards-dev.twitter.com/validator)
 
+# Link to App
+
+- [Android](http://developer.android.com/distribute/tools/promote/badges.html)
